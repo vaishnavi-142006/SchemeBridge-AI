@@ -1,0 +1,379 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Discover government schemes, check eligibility and receive application guidance through SchemeBridge AI.">
+
+    <meta name="author" content="Raising Stars">
+
+    <title>SchemeBridge AI | Government Scheme Accessibility Platform</title>
+
+    <!-- Google Fonts -->
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Noto+Sans+Kannada:wght@400;600&family=Noto+Sans+Devanagari:wght@400;600&display=swap"
+          rel="stylesheet">
+
+    <!-- CSS File -->
+
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- JavaScript File -->
+
+    <script src="schemes.js" defer></script>
+    <script src="script.js" defer></script>
+
+</head>
+
+<body>
+
+    <!-- ==============================
+         HEADER
+    =============================== -->
+
+    <header class="site-header">
+
+        <div class="developer-strip">
+
+            Developed by <strong>Raising Stars</strong>
+
+            |
+
+            <a href="mailto:raisingstars1@gmail.com">
+                raisingstars1@gmail.com
+            </a>
+
+        </div>
+
+        <div class="navigation-bar">
+
+            <div class="container navigation-inner">
+
+                <div class="brand-group">
+
+                    <!-- Menu Button -->
+
+                    <button
+                        class="icon-button menu-button"
+                        id="menu-button"
+                        type="button"
+                        aria-label="Open menu"
+                        aria-controls="menu-drawer"
+                        aria-expanded="false">
+
+                        <svg viewBox="0 0 24 24"
+                             aria-hidden="true">
+
+                            <path d="M4 6h16M4 12h16M4 18h16"/>
+
+                        </svg>
+
+                    </button>
+
+                    <!-- Website Logo -->
+
+                    <a class="brand"
+                       href="#/"
+                       aria-label="SchemeBridge AI Home">
+
+                        <span class="brand-mark">S</span>
+
+                        <span>
+                            SchemeBridge
+                            <span class="saffron-text">AI</span>
+                        </span>
+
+                    </a>
+
+                </div>
+
+                <!-- Language Selection -->
+
+                <div class="language-switch"
+                     role="group"
+                     aria-label="Select language">
+
+                    <button
+                        type="button"
+                        data-action="language"
+                        data-lang="en"
+                        aria-pressed="true">
+
+                        EN
+
+                    </button>
+
+                    <button
+                        type="button"
+                        data-action="language"
+                        data-lang="hi"
+                        aria-pressed="false">
+
+                        हिंदी
+
+                    </button>
+
+                    <button
+                        type="button"
+                        data-action="language"
+                        data-lang="kn"
+                        aria-pressed="false">
+
+                        ಕನ್ನಡ
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <!-- ==============================
+         SIDEBAR OVERLAY
+    =============================== -->
+
+    <div
+        class="drawer-overlay"
+        id="drawer-overlay"
+        hidden>
+
+    </div>
+
+    <!-- ==============================
+         SIDEBAR NAVIGATION
+    =============================== -->
+
+    <aside
+        class="menu-drawer"
+        id="menu-drawer"
+        aria-label="Main navigation"
+        aria-hidden="true">
+
+        <div class="drawer-heading">
+
+            <div>
+
+                <p class="drawer-title">
+                    SchemeBridge AI
+                </p>
+
+                <p class="drawer-subtitle">
+                    Government schemes made simple
+                </p>
+
+            </div>
+
+            <button
+                class="icon-button"
+                id="menu-close"
+                type="button"
+                aria-label="Close menu">
+
+                <svg viewBox="0 0 24 24"
+                     aria-hidden="true">
+
+                    <path d="M6 6l12 12M18 6L6 18"/>
+
+                </svg>
+
+            </button>
+
+        </div>
+
+        <!-- Navigation Links -->
+
+        <nav class="drawer-nav">
+
+            <a href="#/" data-nav="/">
+
+                <span>⌂</span>
+
+                Home
+
+            </a>
+
+            <a href="#/search" data-nav="/search">
+
+                <span>⌕</span>
+
+                Explore Government Schemes
+
+            </a>
+
+            <a href="#/assistant" data-nav="/assistant">
+
+                <span>✦</span>
+
+                AI Assistant
+
+            </a>
+
+            <a href="#/deadlines" data-nav="/deadlines">
+
+                <span>◷</span>
+
+                Saved Schemes & Deadlines
+
+            </a>
+
+            <a href="#/help" data-nav="/help">
+
+                <span>?</span>
+
+                Help Center
+
+            </a>
+
+        </nav>
+
+        <!-- Developer Information -->
+
+        <div class="drawer-contact">
+
+            <p>
+                Developed by
+                <strong>Raising Stars</strong>
+            </p>
+
+            <a href="mailto:raisingstars1@gmail.com">
+
+                raisingstars1@gmail.com
+
+            </a>
+
+        </div>
+
+    </aside>
+
+    <!-- ==============================
+         MAIN WEBSITE CONTENT
+    =============================== -->
+
+    <main id="app" tabindex="-1">
+
+        <!--
+            JavaScript dynamically displays:
+
+            1. Homepage
+            2. Citizen Profile
+            3. Government Scheme Categories
+            4. Eligibility Results
+            5. Scheme Search
+            6. Scheme Details
+            7. Document Checklist
+            8. Document Preview
+            9. AI Assistant
+            10. Application Planner
+            11. Saved Schemes
+            12. Deadline Reminders
+            13. Help Center
+        -->
+
+        <noscript>
+
+            <p class="noscript">
+
+                Please enable JavaScript in your browser
+                to use SchemeBridge AI.
+
+            </p>
+
+        </noscript>
+
+    </main>
+
+    <!-- ==============================
+         FOOTER
+    =============================== -->
+
+    <footer class="site-footer">
+
+        <p>
+
+            <strong>SchemeBridge AI</strong>
+
+            <br>
+
+            Government Scheme Accessibility Platform
+
+        </p>
+
+        <p>
+
+            Developed by <strong>Raising Stars</strong>
+
+            |
+
+            <a href="mailto:raisingstars1@gmail.com">
+
+                Contact Us
+
+            </a>
+
+        </p>
+
+        <p>
+
+            <a href="https://www.myscheme.gov.in/"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                myScheme
+
+            </a>
+
+            |
+
+            <a href="https://www.india.gov.in/"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                National Portal of India
+
+            </a>
+
+        </p>
+
+        <p>
+
+            An independent student-developed platform.
+
+            Scheme information and eligibility must be
+            verified through official government portals.
+
+        </p>
+
+    </footer>
+
+    <!-- ==============================
+         TOAST NOTIFICATIONS
+    =============================== -->
+
+    <div
+        class="toast"
+        id="toast"
+        role="status"
+        aria-live="polite">
+
+    </div>
+
+</body>
+
+</html>
